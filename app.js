@@ -406,6 +406,8 @@ function demoMarkers(range) {
     { id: uid(), t: day(2022, 12, 15), label: 'Diet', color: 'oklch(0.72 0.12 80)' },
     { id: uid(), t: day(2025, 1, 1), label: 'Recomp', color: 'oklch(0.58 0.13 300)' },
     { id: uid(), t: day(2026, 2, 1), label: 'Cut', color: 'oklch(0.64 0.11 195)' },
+    { id: uid(), t: day(2026, 6, 12), label: 'Maintenance', color: 'oklch(0.66 0.12 150)' },
+    { id: uid(), t: day(2026, 6, 29), label: 'Bulk', color: 'oklch(0.63 0.13 25)' },
   ];
 }
 
